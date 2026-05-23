@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Balabhadra Kumar 👋
 
-<!--
-**PBalabhadrakumar/PBalabhadrakumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer and Full-Stack Developer focused on:
+- Computer Vision
+- NLP
+- Real-Time AI Systems
+- Cloud-Based ML Deployment
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+Python • C++ • Java • SQL • JavaScript
+
+### AI/ML
+TensorFlow • PyTorch • OpenCV • Scikit-learn • MediaPipe
+
+### Cloud & DevOps
+GCP • Docker • Kubernetes • GitHub Actions
+
+### Web
+Flask • Django • Streamlit • REST APIs
+
+---
+
+## Featured Projects
+
+### PhysioNet AI
+Hybrid CNN-LSTM model for real-time pose estimation.
+
+### Fake News Detection
+NLP-based classification system using TF-IDF and ML algorithms.
+
+### Air Canvas
+Gesture recognition system using OpenCV and MediaPipe.
+
+### Fitness Management System
+Full-stack application with authentication and database integration.
+
+---
+
+## Competitive Programming
+- LeetCode
+- CodeChef
+- HackerRank
+
+---
+
+## Connect With Me
+- LinkedIn
+- Email
